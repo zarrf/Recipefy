@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "488055098261",
+    "project_id": "recipefy-b7d8e",
+    "storage_bucket": "recipefy-b7d8e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:488055098261:android:f73ddc01e868cf9e76049c",
+        "android_client_info": {
+          "package_name": "com.example.recipefy"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyChgJQBlNsmsr4yA7v0NE_CbWJ95EOO3GQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

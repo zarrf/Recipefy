@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Modern & Sleek Palette -->
+    <color name="primary">#2D5A27</color> <!-- Deep Leaf Green -->
+    <color name="primary_container">#D1E8D0</color>
+    <color name="on_primary_container">#0A2008</color>
+    <color name="primary_light">#D1E8D0</color>
+    
+    <color name="secondary">#8B5E3C</color> <!-- Warm Cocoa -->
+    <color name="secondary_container">#F3E9E0</color>
+    
+    <color name="accent">#E67E22</color> <!-- Burnt Orange -->
+    <color name="accent_light">#FDF2E9</color>
+    
+    <color name="background">#FBFBFB</color> <!-- Off White -->
+    <color name="surface">#FFFFFF</color>
+    <color name="surface_variant">#F2F2F2</color>
+    
+    <color name="text_primary">#1A1C19</color>
+    <color name="text_secondary">#43493E</color>
+    <color name="text_hint">#74796E</color>
+    
+    <color name="error">#BA1A1A</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="gray">#808080</color> <!-- Added for Profile Fragment -->
+
+    <!-- Badges -->
+    <color name="ai_badge">#6750A4</color> <!-- Purple for AI -->
+    <color name="spoonacular_badge">#2D5A27</color>
+</resources>

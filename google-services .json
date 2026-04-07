@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "706797460615",
+    "project_id": "uptmeventmanagement-fe244",
+    "storage_bucket": "uptmeventmanagement-fe244.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:706797460615:android:4d7ee3eba845ffa4a02c22",
+        "android_client_info": {
+          "package_name": "com.example.uptmeventmanagement"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCDKDwRM9RIUSq-UDi8hg7uU0Eomv5kAA4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
